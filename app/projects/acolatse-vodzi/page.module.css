@@ -1,0 +1,374 @@
+
+.caseStudy {
+  --case-bg: #ffffff;
+  --case-surface: #f5f5f5;
+  --case-line: #e5e5e5;
+  --case-text: #292929;
+  --case-muted: #777777;
+
+  min-height: 100vh;
+  background: var(--case-bg);
+  color: var(--case-text);
+  font-family: var(--body, sans-serif);
+}
+
+.caseStudy a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.1rem max(1.5rem, calc((100% - 1180px) / 2));
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid var(--case-line);
+  backdrop-filter: blur(10px);
+}
+
+.brand {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.backLink {
+  color: var(--case-muted) !important;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.backLink:hover {
+  color: var(--case-text) !important;
+}
+
+.container {
+  width: min(100% - 3rem, 1050px);
+  margin-inline: auto;
+}
+
+.hero {
+  max-width: 850px;
+  padding: 8rem 0 5rem;
+}
+
+.eyebrow {
+  margin-bottom: 1.5rem;
+  color: var(--case-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+}
+
+.eyebrow span {
+  margin-inline: 0.35rem;
+}
+
+.hero h1 {
+  font-family: var(--display, sans-serif);
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+}
+
+.hero h1 span {
+  color: #858585;
+}
+
+.intro {
+  max-width: 650px;
+  margin-top: 2rem;
+  color: var(--case-muted);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.9;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 2rem;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.75rem 1.3rem;
+  border: 1px solid var(--case-text);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.primaryButton {
+  background: var(--case-text);
+  color: #ffffff !important;
+}
+
+.primaryButton:hover {
+  background: #111111;
+  transform: translateY(-2px);
+}
+
+.secondaryButton {
+  background: transparent;
+  color: var(--case-text) !important;
+}
+
+.secondaryButton:hover {
+  background: var(--case-surface);
+  transform: translateY(-2px);
+}
+
+.projectMeta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--case-line);
+}
+
+.projectMeta div {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.projectMeta span {
+  color: var(--case-muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+}
+
+.projectMeta strong {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.projectVisual {
+  margin-bottom: 5rem;
+}
+
+.visualPlaceholder {
+  position: relative;
+  display: flex;
+  min-height: 440px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 3rem 1.5rem;
+  border: 1px solid var(--case-line);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 50% 30%, #ffffff 0, transparent 55%),
+    #eeeeee;
+  text-align: center;
+}
+
+.visualPlaceholder > span:first-child {
+  color: var(--case-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+}
+
+.visualPlaceholder strong {
+  margin-top: 1rem;
+  font-family: var(--display, sans-serif);
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.visualPlaceholder p {
+  margin-top: 1rem;
+  color: var(--case-muted);
+}
+
+.visualLabel {
+  position: absolute;
+  bottom: 1.5rem;
+  color: var(--case-muted);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+}
+
+.contentSection {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 3rem;
+  padding: 4rem 0;
+  border-top: 1px solid var(--case-line);
+}
+
+.sectionLabel {
+  padding-top: 0.5rem;
+  color: var(--case-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+.sectionContent h2 {
+  max-width: 650px;
+  margin-bottom: 1.5rem;
+  font-family: var(--display, sans-serif);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.sectionContent > p {
+  max-width: 650px;
+  margin-bottom: 1.25rem;
+  color: var(--case-muted);
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.featureList {
+  margin-top: 2rem;
+  border-top: 1px solid var(--case-line);
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: 45px 1fr;
+  gap: 1rem;
+  padding: 1.6rem 0;
+  border-bottom: 1px solid var(--case-line);
+}
+
+.featureNumber {
+  color: #999999;
+  font-size: 0.8rem;
+}
+
+.feature h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.feature p {
+  margin: 0;
+  color: var(--case-muted);
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+
+.techList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.techList li {
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--case-line);
+  border-radius: 7px;
+  background: var(--case-surface);
+  color: var(--case-text);
+  font-size: 0.88rem;
+}
+
+.finalCta {
+  margin: 4rem 0;
+  padding: 5rem 2rem;
+  border: 1px solid var(--case-line);
+  border-radius: 18px;
+  background: var(--case-surface);
+  text-align: center;
+}
+
+.finalCta h2 {
+  margin-bottom: 1rem;
+  font-family: var(--display, sans-serif);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.finalCta > p:not(.eyebrow) {
+  color: var(--case-muted);
+}
+
+.finalCta .heroActions {
+  justify-content: center;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--case-line);
+  color: var(--case-muted);
+  font-size: 0.85rem;
+}
+
+.footer a:hover {
+  color: var(--case-text);
+}
+
+@media (max-width: 700px) {
+  .container {
+    width: min(100% - 2rem, 1050px);
+  }
+
+  .nav {
+    padding: 1rem;
+  }
+
+  .hero {
+    padding: 5rem 0 3rem;
+  }
+
+  .projectMeta {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-top: 3rem;
+  }
+
+  .visualPlaceholder {
+    min-height: 300px;
+  }
+
+  .contentSection {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 3rem 0;
+  }
+
+  .sectionLabel {
+    padding-top: 0;
+  }
+
+  .finalCta {
+    padding: 3rem 1.25rem;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .primaryButton,
+  .secondaryButton {
+    transition: none;
+  }
+}

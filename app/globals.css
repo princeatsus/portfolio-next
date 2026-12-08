@@ -68,6 +68,17 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 .btn.primary { background: var(--text); color: #fff; }
 .btn.primary:hover { background: #1f1f1f; }
 .text-link { text-underline-offset: 4px; font-weight: 400; }
+.project-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+.project-action { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; padding: 0.65rem 1rem; border: 1px solid var(--text); border-radius: 8px; font-size: 0.9rem; font-weight: 400; line-height: 1.2; text-align: center; text-decoration: none; transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease; }
+.project-action-primary { background: var(--text); color: #fff; }
+.project-action-primary:hover { background: #1f1f1f; border-color: #1f1f1f; }
+.project-action-secondary { background: transparent; color: var(--text); }
+.project-action-secondary:hover { background: var(--surface); }
+
+@media (max-width: 480px) {
+  .project-actions { width: 100%; }
+  .project-action { flex: 1 1 160px; }
+}
 
 .band { background: var(--surface); padding-block: 5rem; }
 

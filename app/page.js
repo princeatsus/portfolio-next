@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import CountUp from "@/components/CountUp";
 import Image from "next/image";
+import Link from "next/link";
 import ContactSection from "./components/ContactSection";
 import LandingExperience from "./components/LandingExperience";
 import Nav from "./components/Nav";
@@ -100,7 +101,7 @@ export default function Home() {
               React, Next.js, Node.js and Supabase.
             </p>
             <div className="hero-stats">
-              <div><strong><CountUp end={3} suffix="+" /></strong><span>Projects Built</span></div>
+              <div><strong><CountUp end={2}  /></strong><span>Projects Built</span></div>
               <div><strong><CountUp end={1} suffix="+" /></strong><span>Years Teaching ICT</span></div>
               <div><strong>2026</strong><span>Final Year</span></div>
             </div>
@@ -199,6 +200,46 @@ export default function Home() {
           <h2>Projects</h2>
 
           <article className="project">
+            <div
+              className="shot"
+              role="img"
+              aria-label="Preview of Acolatse Vodzi Movie Night 2026"
+            >
+              <span>Acolatse Vodzi</span>
+            </div>
+            <div className="info">
+              <h3>Acolatse Vodzi Movie Night 2026</h3>
+              <p>
+                A web-based movie night matching platform built to help students find their assigned movie night partners through a searchable matching system.
+              </p>
+              <div className="project-actions">
+                <a
+                  className="project-action project-action-primary"
+                  href="https://acolatse-vodzi-mvn.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View live website
+                </a>
+                <a
+                  className="project-action project-action-secondary"
+                  href="https://github.com/princeatsus/acolatse-vodzi-mvn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View code
+                </a>
+                <Link
+                  className="project-action project-action-secondary"
+                  href="/projects/acolatse-vodzi"
+                >
+                  View Case Study
+                </Link>
+              </div>
+            </div>
+          </article>
+
+          <article className="project">
             <div className="shot shot-image">
               <Image
                 src="/projects/ddms.png"
@@ -215,42 +256,16 @@ export default function Home() {
               <ul className="chips">
                 <li>Next.js</li><li>Node.js</li><li>Supabase</li><li>PostgreSQL</li><li>Paystack</li>
               </ul>
-              <a className="text-link" href="https://github.com/princeatsus">View code</a>
-            </div>
-          </article>
-
-           
-
-          <article className="project">
-            <div className="shot" role="img" aria-label="Screenshot of the RJCNFH church website">
-              <span>RJCNFH</span>
-            </div>
-            <div className="info">
-              <h3>RJCNFH church website</h3>
-              <p>
-                The website for my church family house, built from scratch and
-                maintained alongside the media team&apos;s social content.
-              </p>
-              <ul className="chips">
-                <li>HTML</li><li>CSS</li><li>JavaScript</li>
-              </ul>
-              <a className="text-link" href="https://github.com/princeatsus">View code</a>
-            </div>
-          </article>
-
-          <article className="project">
-            <div className="shot" role="img" aria-label="Preview of FaithFlix">
-              <span>FaithFlix</span>
-            </div>
-            <div className="info">
-              <h3>FaithFlix <span className="badge">In progress</span></h3>
-              <p>
-                A YouTube-style video platform for faith content, with a navy and
-                gold interface. The frontend is built and the backend is next.
-              </p>
-              <ul className="chips">
-                <li>HTML, CSS, JavaScript</li><li>PHP</li><li>MySQL</li>
-              </ul>
+              <div className="project-actions">
+                <a
+                  className="project-action project-action-secondary"
+                  href="https://github.com/princeatsus"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View code
+                </a>
+              </div>
             </div>
           </article>
         </section>
