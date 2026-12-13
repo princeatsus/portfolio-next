@@ -19,7 +19,7 @@ const tech = [
 
 const aboutParagraphs = [
   "Hi, I'm Prince Elesi, a Higher National Diploma student in Information Technology at Ho Technical University, based in Aflao, Ghana. I'm working towards becoming a software engineer who builds reliable systems that solve real problems.",
-  "I built the Departmental Dues Management System for the COMPSSA HTU Hackathon 2026, with live Paystack payments, Mobile Money reconciliation and an audit trail. Before that, I spent a year teaching ICT, and I also lead the media team at my church, which taught me how to explain things clearly and work with people.",
+  "I recently built a movie night matching website for students. Before that, I spent a year teaching ICT, and I also lead the media team at my church, which taught me how to explain things clearly and work with people.",
   "I'm now documenting my journey online, one project at a time. My long-term goal is to turn the systems I build into real businesses that serve people in my community. If you have an internship, a project or just a question, I'd love to hear from you.",
 ];
 
@@ -27,7 +27,7 @@ const aboutFacts = [
   { label: "Focus", value: "Software engineering", icon: "code" },
   { label: "Currently seeking", value: "Internships and entry-level roles", icon: "briefcase" },
   { label: "Leadership", value: "Media Head, CASA HTU", icon: "users" },
-  { label: "Current project", value: "Departmental Dues Management System", icon: "layers" },
+  { label: "Current project", value: "Acolatse Vodzi Movie Night", icon: "layers" },
 ];
 
 const aboutFactIcons = {
@@ -101,7 +101,7 @@ export default function Home() {
               React, Next.js, Node.js and Supabase.
             </p>
             <div className="hero-stats">
-              <div><strong><CountUp end={2}  /></strong><span>Projects Built</span></div>
+              <div><strong><CountUp end={1}  /></strong><span>Projects Built</span></div>
               <div><strong><CountUp end={1} suffix="+" /></strong><span>Years Teaching ICT</span></div>
               <div><strong>2026</strong><span>Final Year</span></div>
             </div>
@@ -239,35 +239,6 @@ export default function Home() {
             </div>
           </article>
 
-          <article className="project">
-            <div className="shot shot-image">
-              <Image
-                src="/projects/ddms.png"
-                alt="DDMS accountant dashboard"
-                width={1200}
-                height={720}
-              />
-            </div>
-            <div className="info">
-              <h3>Departmental Dues Management System</h3>
-              <p>
-                A role-based platform for collecting and tracking departmental dues, built for the COMPSSA HTU Hackathon 2026. Students sign in with HTU Google accounts and pay through a Paystack integration (tested in test mode). Treasurers reconcile Mobile Money CSV exports with fuzzy matching, and every change is written to an audit log. Shown here as a demo.
-              </p>
-              <ul className="chips">
-                <li>Next.js</li><li>Node.js</li><li>Supabase</li><li>PostgreSQL</li><li>Paystack</li>
-              </ul>
-              <div className="project-actions">
-                <a
-                  className="project-action project-action-secondary"
-                  href="https://github.com/princeatsus"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View code
-                </a>
-              </div>
-            </div>
-          </article>
         </section>
 
         <ContactSection />

@@ -25,11 +25,11 @@ export const metadata = {
   metadataBase: new URL("https://princeelesi.vercel.app"),
   title: "Prince Elesi | Aspiring Software Engineer",
   description:
-    "HND Information Technology student building reliable systems. See my projects, including a live dues management platform with Paystack payments.",
+    "HND Information Technology student building reliable systems. Explore projects and the Acolatse Vodzi Movie Night matching website.",
   openGraph: {
     title: "Prince Elesi | Aspiring Software Engineer",
     description:
-      "HND Information Technology student building reliable systems. See my projects, including a live dues management platform with Paystack payments.",
+      "HND Information Technology student building reliable systems. Explore projects and the Acolatse Vodzi Movie Night matching website.",
     type: "website",
     siteName: "Prince Elesi",
   },
@@ -37,7 +37,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Prince Elesi | Aspiring Software Engineer",
     description:
-      "HND Information Technology student building reliable systems. See my projects, including a live dues management platform with Paystack payments.",
+      "HND Information Technology student building reliable systems. Explore projects and the Acolatse Vodzi Movie Night matching website.",
   },
 };
 
