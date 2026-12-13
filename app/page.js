@@ -205,12 +205,14 @@ export default function Home() {
           <h2>Projects</h2>
 
           <article className="project">
-            <div
-              className="shot"
-              role="img"
-              aria-label="Preview of Acolatse Vodzi Movie Night 2026"
-            >
-              <span>Acolatse Vodzi</span>
+            <div className="shot shot-image">
+              <Image
+                src="/images/acolatse-vodzi.png"
+                alt="Acolatse Vodzi Movie Night website homepage"
+                fill
+                sizes="(max-width: 800px) 100vw, 55vw"
+                style={{ objectFit: "cover", objectPosition: "top" }}
+              />
             </div>
             <div className="info">
               <h3>Acolatse Vodzi Movie Night 2026</h3>

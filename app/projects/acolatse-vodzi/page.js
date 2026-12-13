@@ -1,4 +1,5 @@
 
+import Image from "next/image";
 import Link from "next/link";
 import styles from "./page.module.css";
 
@@ -116,12 +117,13 @@ export default function AcolatseVodziCaseStudy() {
 
         <section className={styles.projectVisual}>
           <div className={styles.visualPlaceholder}>
-            <span>ACOLATSE VODZI</span>
-            <strong>Movie Night 2026</strong>
-            <p>One night. New connections. Great memories.</p>
-            <span className={styles.visualLabel}>
-              PROJECT PREVIEW
-            </span>
+            <Image
+              src="/images/acolatse-vodzi.png"
+              alt="Acolatse Vodzi Movie Night website homepage"
+              fill
+              sizes="(max-width: 800px) 100vw, 1200px"
+              style={{ objectFit: "cover", objectPosition: "top" }}
+            />
           </div>
         </section>
 

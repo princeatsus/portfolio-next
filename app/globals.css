@@ -125,7 +125,7 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 .project { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.5rem; align-items: center; margin-bottom: 4rem; }
 .project:nth-of-type(even) .shot { order: 2; }
 .shot { aspect-ratio: 16 / 10; border-radius: 12px; border: 1px solid var(--line); display: grid; place-items: center; background: var(--surface); font: 700 2rem var(--display); color: #b5b5b5; background-size: cover; background-position: top; }
-.shot-image { display: block; aspect-ratio: auto; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, .12); }
+.shot-image { display: block; position: relative; aspect-ratio: 16 / 10; overflow: hidden; border: 0; box-shadow: none; }
 .shot-image img { display: block; width: 100%; height: auto; }
 .info h3 { margin-bottom: .75rem; }
 .badge { font: 400 .8rem var(--body); background: var(--text); color: #fff; padding: .15rem .6rem; border-radius: 999px; vertical-align: middle; margin-left: .5rem; }
