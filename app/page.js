@@ -165,6 +165,11 @@ export default function Home() {
                 <p className="date">1 year</p>
                 <p>Taught ICT to students for one year.</p>
               </li>
+              <li>
+                <h3>School Prefect, St Anthony RC Basic School</h3>
+                <p className="date">Junior High School</p>
+                <p>Served as a school prefect, supporting school discipline and helping fellow students.</p>
+              </li>
             </ol>
           </div>
         </section>
